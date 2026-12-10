@@ -253,7 +253,7 @@ export default function Home() {
                 href="#dashboard"
                 className="flex items-center gap-3 rounded-lg bg-blue-50 px-4 py-3 font-medium text-blue-700"
               >
-                <span>▦</span>
+                
                 Dashboard
               </a>
 
@@ -261,7 +261,7 @@ export default function Home() {
                 href="#tasks"
                 className="flex items-center gap-3 rounded-lg px-4 py-3 text-gray-600 hover:bg-gray-50"
               >
-                <span>☑</span>
+                
                 My Tasks
               </a>
 
@@ -269,7 +269,7 @@ export default function Home() {
                 href="#progress"
                 className="flex items-center gap-3 rounded-lg px-4 py-3 text-gray-600 hover:bg-gray-50"
               >
-                <span>◷</span>
+                
                 Progress
               </a>
 
